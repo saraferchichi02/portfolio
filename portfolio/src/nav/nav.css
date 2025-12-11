@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    background-color: #b6987e;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  padding: 30px;
+    border-bottom:black double 1px;
+
+}
+ul{
+      display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style-type: none;
+  font-size: 20px;
+  gap: 90px;
+  padding: 20px;
+}
+li {
+  display: flex;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: pointer;
+}
+li:hover {
+  color: rgb(255, 206, 165);
+  border-bottom: rgb(124, 81, 46) double 2px;
+}

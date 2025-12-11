@@ -1,0 +1,43 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.hero {
+  height: 100vh;
+  background-repeat: no-repeat;
+   background-size: cover;
+background-color: #b6987e;
+display: flex;
+justify-content: space-between;
+color: black;
+padding: 20px;
+
+} 
+.container{
+    padding-top: 80px;
+    padding-left: 60px;
+
+}
+h1{
+    font-size: 100px;
+}
+p{
+    font-size: 20px;
+   padding-top: 10px;
+   
+}
+.me{
+    padding-top: 40px;
+}
+.me p{
+    font-size: 30px;
+}
+.img{
+    background-image: url("../assets/unnamed-removebg-preview.png");
+    /* background-size: cover; */
+    background-repeat: no-repeat;
+    width: 600px;
+    height: 700px;
+  
+}
